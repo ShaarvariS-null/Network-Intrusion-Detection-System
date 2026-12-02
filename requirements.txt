@@ -1,0 +1,6 @@
+streamlit>=1.37
+pandas
+plotly
+bcrypt
+reportlab>=4.0
+pytest
